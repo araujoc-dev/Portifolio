@@ -1,168 +1,244 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Caio Araujo | Portfólio Profissional</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Caio Araujo, estudante de Análise e Desenvolvimento de Sistemas.">
+  <title>Caio Araujo | Portfólio Profissional</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Cabeçalho e menu de navegação -->
-    <header class="cabecalho">
-        <div class="container-cabecalho">
-            <h1 class="logo">Caio Araujo</h1>
-            <nav class="menu" aria-label="Menu principal">
-                <ul>
-                    <li><a href="#apresentacao">Início</a></li>
-                    <li><a href="#sobre">Sobre mim</a></li>
-                    <li><a href="#formacao">Formação</a></li>
-                    <li><a href="#competencias">Competências</a></li>
-                    <li><a href="#projetos">Projetos</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </nav>
+  <header class="topo">
+    <div class="container">
+      <a href="#apresentacao" class="logo">Caio<span>.</span>dev</a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="#apresentacao">Início</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#competencias">Competências</a>
+        <a href="#estudos">Estudos</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="apresentacao">
+      <div class="container hero">
+        <div>
+          <p class="eyebrow">Olá, eu sou</p>
+          <h1>Caio <em>Araujo</em></h1>
+          <p class="sub">Estudante de Análise e Desenvolvimento de Sistemas, focado em desenvolvimento web e sempre aprendendo algo novo.</p>
+          <div class="botoes">
+            <a class="btn btn-primario" href="#projetos">Ver projetos</a>
+            <a class="btn btn-contorno" href="#contato">Contato</a>
+          </div>
         </div>
-    </header>
+        <div class="foto-moldura">
+          <span aria-hidden="true">CA</span>
+          <img src="foto-perfil.jpg" alt="Foto de perfil de Caio Araujo" onerror="this.remove()">
+        </div>
+      </div>
+    </section>
 
-    <main>
+    <section id="sobre">
+      <div class="container">
+        <p class="eyebrow">01 · Sobre mim</p>
+        <h2>Começando a jornada como desenvolvedor</h2>
+        <div class="sobre-texto">
+          <p>Sou estudante de Análise e Desenvolvimento de Sistemas, ainda no início da minha jornada como desenvolvedor. Busco ir além da faculdade, estudando por conta própria e me dedicando a cursos e certificações para me tornar um profissional cada vez mais qualificado.</p>
+          <p>Tenho interesse na área de <strong>desenvolvimento web</strong> e estou sempre buscando aprender novas tecnologias.</p>
+        </div>
+      </div>
+    </section>
 
-        <!-- Seção de apresentação -->
-        <section id="apresentacao" class="secao apresentacao">
-            <div class="container">
-                <img src="foto-perfil.jpg" alt="Foto de perfil de Caio Araujo" class="foto-perfil">
-                <h2>Caio Araujo</h2>
-                <p class="titulo-profissional">Estudante de Análise e Desenvolvimento de Sistemas</p>
+    <section id="formacao">
+      <div class="container">
+        <p class="eyebrow">02 · Formação</p>
+        <h2>Formação e cursos</h2>
+        <ul class="linha-tempo">
+          <li>
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <span>Universidade Cruzeiro do Sul · em andamento</span>
+          </li>
+          <li>
+            <h3>Inglês profissionalizante</h3>
+            <span>Enjoy</span>
+          </li>
+          <li>
+            <h3>Curso em Vídeo: Python e HTML/CSS</h3>
+            <span>Estudo por conta própria · Python (módulos 1 a 3) e HTML/CSS (módulos 1 e 2)</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="competencias">
+      <div class="container">
+        <p class="eyebrow">03 · Competências</p>
+        <h2>O que eu sei fazer</h2>
+        <div class="duas-colunas">
+          <div>
+            <h3 class="subtitulo">Técnicas</h3>
+            <div class="skills">
+              <div><div class="skill-linha"><span>HTML</span><span>Básico</span></div><div class="barra"><i style="width:45%"></i></div></div>
+              <div><div class="skill-linha"><span>CSS</span><span>Básico</span></div><div class="barra"><i style="width:35%"></i></div></div>
+              <div><div class="skill-linha"><span>Python</span><span>Básico</span></div><div class="barra"><i style="width:50%"></i></div></div>
+              <div><div class="skill-linha"><span>C</span><span>Inicial</span></div><div class="barra"><i style="width:25%"></i></div></div>
+              <div><div class="skill-linha"><span>JavaScript</span><span>Inicial</span></div><div class="barra"><i style="width:20%"></i></div></div>
             </div>
-        </section>
+          </div>
+          <div>
+            <h3 class="subtitulo">Comportamentais</h3>
+            <ul class="soft">
+              <li><strong>Dedicação e autodidatismo</strong><span>Estudo por conta própria além da faculdade, buscando cursos e certificações.</span></li>
+              <li><strong>Trabalho em equipe</strong><span>Participação em trabalhos e apresentações em grupo durante a faculdade.</span></li>
+              <li><strong>Organização e gestão do tempo</strong><span>Uso de Kanban para organizar tarefas e prazos.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <!-- Seção Sobre mim -->
-        <section id="sobre" class="secao">
-            <div class="container">
-                <h2>Sobre mim</h2>
-                <p>
-                    Sou estudante de Análise e Desenvolvimento de Sistemas, ainda no início da minha
-                    jornada como desenvolvedor. Busco ir além da faculdade, estudando por conta própria
-                    e me dedicando a cursos e certificações para me tornar um profissional cada vez mais
-                    qualificado.
-                </p>
-                <p>
-                    Tenho interesse na área de <strong>desenvolvimento web</strong> e estou sempre
-                    buscando aprender novas tecnologias.
-                </p>
-            </div>
-        </section>
+    <section id="estudos">
+      <div class="container">
+        <p class="eyebrow">04 · Estudos</p>
+        <h2>O que venho praticando</h2>
+        <div class="grade grade-2">
 
-        <!-- Seção de formação e cursos -->
-        <section id="formacao" class="secao">
-            <div class="container">
-                <h2>Formação e cursos</h2>
-                <ul class="lista-formacao">
-                    <li>
-                        <strong>Análise e Desenvolvimento de Sistemas</strong> — Universidade Cruzeiro do Sul
-                        <span class="status">(em andamento)</span>
-                    </li>
-                    <li>
-                        <strong>Inglês profissionalizante</strong> — Enjoy
-                    </li>
-                </ul>
-            </div>
-        </section>
+          <article class="cartao">
+            <span class="tag">Python · Módulo 1</span>
+            <h3>Primeiros passos e condicionais</h3>
+            <p>Entrada e saída de dados, módulos do Python e decisões com if/else.</p>
+            <ul class="chips">
+              <li>math</li><li>random</li><li>strings</li><li>Radar eletrônico</li><li>Ano bissexto</li>
+            </ul>
+            <a class="link-seta" href="https://github.com/araujoc-dev/FUNDAMENTOS-PYTHON" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </article>
 
-        <!-- Seção de competências -->
-        <section id="competencias" class="secao">
-            <div class="container">
-                <h2>Competências técnicas</h2>
-                <ul class="lista-competencias">
-                    <li>HTML <span class="nivel">Inicial</span></li>
-                    <li>CSS <span class="nivel">Inicial</span></li>
-                    <li>Python <span class="nivel">Inicial</span></li>
-                    <li>C <span class="nivel">Inicial</span></li>
-                    <li>JavaScript <span class="nivel">Inicial</span></li>
-                </ul>
+          <article class="cartao">
+            <span class="tag">Python · Módulo 2</span>
+            <h3>Condições e repetições</h3>
+            <p>if/elif, laços for e while, validação de dados e menus de opções.</p>
+            <ul class="chips">
+              <li>Pedra, papel e tesoura</li><li>Números primos</li><li>Fibonacci</li><li>Caixa eletrônico</li>
+            </ul>
+            <a class="link-seta" href="https://github.com/araujoc-dev/FUNDAMENTOS-PYTHON" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </article>
 
-                <h2>Competências comportamentais</h2>
-                <ul class="lista-comportamental">
-                    <li>
-                        <strong>Dedicação e autodidatismo</strong> — Estudo por conta própria além da
-                        faculdade, buscando cursos e certificações.
-                    </li>
-                    <li>
-                        <strong>Trabalho em equipe</strong> — Participação em trabalhos e apresentações
-                        em grupo durante a faculdade.
-                    </li>
-                    <li>
-                        <strong>Organização e gestão do tempo</strong> — Uso de Kanban para organizar
-                        tarefas e prazos.
-                    </li>
-                </ul>
-            </div>
-        </section>
+          <article class="cartao">
+            <span class="tag">Python · Módulo 3</span>
+            <h3>Estruturas de dados</h3>
+            <p>Tuplas, listas, matrizes e dicionários aplicados em pequenos sistemas.</p>
+            <ul class="chips">
+              <li>Tuplas</li><li>Listas</li><li>Matrizes</li><li>Dicionários</li><li>Boletim</li><li>Cadastro de jogador</li>
+            </ul>
+            <a class="link-seta" href="https://github.com/araujoc-dev/FUNDAMENTOS-PYTHON" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </article>
 
-        <!-- Seção de projetos -->
-        <section id="projetos" class="secao">
-            <div class="container">
-                <h2>Projetos</h2>
+          <article class="cartao">
+            <span class="tag">HTML e CSS · Módulos 1 e 2</span>
+            <h3>Páginas web do zero</h3>
+            <p>Estrutura de páginas, links, imagens, áudio e vídeo, teoria das cores e primeiros estilos em CSS.</p>
+            <ul class="chips">
+              <li>Tags semânticas</li><li>Links</li><li>Mídia</li><li>Cores</li><li>style.css</li>
+            </ul>
+            <a class="link-seta" href="https://github.com/araujoc-dev/FUNDAMENTOS-HTML-CSS" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </article>
 
-                <article class="cartao-projeto">
-                    <ul class="carrossel" aria-label="Imagens do projeto Fast Track" tabindex="0">
-                        <li><img src="fasttrack_1.svg" alt="Capa do projeto Fast Track" loading="lazy"></li>
-                        <li><img src="fasttrack_2.svg" alt="Menu principal do sistema com as quatro opções" loading="lazy"></li>
-                        <li><img src="fasttrack_3.svg" alt="Diagrama da fila FIFO com append e pop(0)" loading="lazy"></li>
-                        <li><img src="fasttrack_4.svg" alt="Estrutura do dicionário que representa um chamado" loading="lazy"></li>
-                        <li><img src="fasttrack_5.svg" alt="Conceitos das unidades 1 a 4 aplicados no projeto" loading="lazy"></li>
-                    </ul>
-                    <h3>Fast Track</h3>
-                    <p><strong>Disciplina:</strong> Fundamentos de Python (ADS)</p>
-                    <p>
-                        Sistema de fila de atendimento (estilo help desk), desenvolvido em Python, com
-                        cadastro de chamados, priorização, fila FIFO e tratamento de erros.
-                    </p>
-                    <p><strong>Minha participação:</strong> Desenvolvimento do código e apresentação, em grupo.</p>
-                    <a href="https://github.com/araujoc-dev/FUNDAMENTOS-PYTHON/tree/main/ads-1semestre-exercicios-python/Projeto%20Fast%20Track"
-                       class="botao" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                </article>
+        </div>
+      </div>
+    </section>
 
-                <article class="cartao-projeto">
-                    <ul class="carrossel" aria-label="Imagens do projeto Arena Tech" tabindex="0">
-                        <li><img src="arenatech_1.svg" alt="Capa do projeto Arena Tech" loading="lazy"></li>
-                        <li><img src="arenatech_2.svg" alt="As oito entradas lidas com scanf" loading="lazy"></li>
-                        <li><img src="arenatech_3.svg" alt="Fórmulas de cálculo de times, energia e custos" loading="lazy"></li>
-                        <li><img src="arenatech_4.svg" alt="Exemplo de relatório de custos do evento" loading="lazy"></li>
-                        <li><img src="arenatech_5.svg" alt="Conceitos de C aplicados no projeto" loading="lazy"></li>
-                    </ul>
-                    <h3>Arena Tech</h3>
-                    <p><strong>Disciplina:</strong> Fundamentos de Linguagem C (ADS)</p>
-                    <p>
-                        Calculadora de custos para eventos de e-sports, desenvolvida em C, que calcula
-                        número de times, consumo de energia, custo de alimentação e custo total do evento.
-                    </p>
-                    <p><strong>Minha participação:</strong> Desenvolvimento do código e apresentação, em grupo.</p>
-                    <a href="https://github.com/araujoc-dev/FUNDAMENTOS-LINGUAGEM-C/tree/main/Linguagem%20C/Projeto%20Arena%20Tech"
-                       class="botao" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                </article>
-            </div>
-        </section>
+    <section id="projetos">
+      <div class="container">
+        <p class="eyebrow">05 · Projetos</p>
+        <h2>Projetos</h2>
+        <h3 class="subtitulo">Da faculdade</h3>
+        <div class="grade grade-2">
 
-        <!-- Seção de contato -->
-        <section id="contato" class="secao">
-            <div class="container">
-                <h2>Contato</h2>
-                <div class="links-contato">
-                    <a href="https://github.com/araujoc-dev" class="botao" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="https://www.linkedin.com/in/caioaraujosri/" class="botao" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href="mailto:araujoc48@gmail.com" class="botao">E-mail</a>
-                </div>
-            </div>
-        </section>
+          <article class="cartao projeto">
+            <span class="tag">Python</span>
+            <h3>Fast Track</h3>
+            <p class="meta">Fundamentos de Python (ADS)</p>
+            <p>Sistema de fila de atendimento (estilo help desk), com cadastro de chamados, priorização, fila FIFO e tratamento de erros.</p>
+            <p class="papel"><strong>Minha participação:</strong> desenvolvimento do código e apresentação, em grupo.</p>
+            <a class="link-seta" href="https://github.com/araujoc-dev/FUNDAMENTOS-PYTHON/tree/main/ads-1semestre-exercicios-python/Projeto%20Fast%20Track" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </article>
 
-    </main>
+          <article class="cartao projeto">
+            <span class="tag">C</span>
+            <h3>Arena Tech</h3>
+            <p class="meta">Fundamentos de Linguagem C (ADS)</p>
+            <p>Calculadora de custos para eventos de e-sports: número de times, consumo de energia, custo de alimentação e custo total do evento.</p>
+            <p class="papel"><strong>Minha participação:</strong> desenvolvimento do código e apresentação, em grupo.</p>
+            <a class="link-seta" href="https://github.com/araujoc-dev/FUNDAMENTOS-LINGUAGEM-C/tree/main/Linguagem%20C/Projeto%20Arena%20Tech" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </article>
 
-    <!-- Rodapé com autoria -->
-    <footer class="rodape">
-        <p>&copy; 2026 Caio Araujo. Todos os direitos reservados.</p>
-        <p>Projeto desenvolvido para a disciplina de Design Profissional.</p>
-    </footer>
+        </div>
+
+        <h3 class="subtitulo" style="margin-top:48px">Projetos em Python</h3>
+        <div class="grade">
+
+          <article class="cartao projeto">
+            <span class="tag">Python</span>
+            <h3>Controle de estoque</h3>
+            <p>Sistema de terminal com menu para cadastrar produtos, listar o estoque com o valor total armazenado, registrar entradas e vendas, com validação de quantidades.</p>
+            <ul class="chips">
+              <li>while</li><li>listas</li><li>dicionários</li><li>condições</li>
+            </ul>
+            <a class="link-seta" href="https://github.com/araujoc-dev/FUNDAMENTOS-PYTHON" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </article>
+
+          <article class="cartao projeto">
+            <span class="tag">Python</span>
+            <h3>Quiz de conhecimentos</h3>
+            <p>Quiz sobre Python com perguntas em ordem aleatória, validação da resposta, contagem de pontos e mensagem final conforme o desempenho.</p>
+            <ul class="chips">
+              <li>tuplas</li><li>listas</li><li>for</li><li>random</li>
+            </ul>
+            <a class="link-seta" href="https://github.com/araujoc-dev/FUNDAMENTOS-PYTHON" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </article>
+
+          <article class="cartao projeto">
+            <span class="tag">Python</span>
+            <h3>Boletim escolar</h3>
+            <p>Cadastro de alunos com três notas, cálculo da média, situação (aprovado, recuperação ou reprovado) e estatísticas gerais da turma.</p>
+            <ul class="chips">
+              <li>dicionários</li><li>listas</li><li>médias</li><li>acumuladores</li>
+            </ul>
+            <a class="link-seta" href="https://github.com/araujoc-dev/FUNDAMENTOS-PYTHON" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container">
+        <div class="contato-caixa">
+          <p class="eyebrow">06 · Contato</p>
+          <h2>Vamos conversar?</h2>
+          <p>Estou aberto a oportunidades de estágio e a trocar ideias sobre desenvolvimento web.</p>
+          <div class="botoes">
+            <a class="btn btn-primario" href="mailto:araujoc48@gmail.com">E-mail</a>
+            <a class="btn btn-contorno" href="https://www.linkedin.com/in/caioaraujosri/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn-contorno" href="https://github.com/araujoc-dev" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Caio Araujo. Todos os direitos reservados.</p>
+    </div>
+  </footer>
 
 </body>
 </html>
