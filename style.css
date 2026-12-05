@@ -177,3 +177,7 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Notas */
+.notas-titulo { margin-top: 48px; }
+.duas-colunas .cartao .skill-linha { gap: 12px; }
